@@ -1,0 +1,10 @@
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\bin\Debug\TestOmronNjNxEipDriver.Console.exe.config
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\bin\Debug\TestOmronNjNxEipDriver.Console.exe
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\bin\Debug\TestOmronNjNxEipDriver.Console.pdb
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\bin\Debug\Net4x.Extensions.Logging.Abstractions.dll
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\bin\Debug\OmronNjNxEipDriver.dll
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\obj\Debug\TestOmronNjNxEipDriver.Console.csproj.CoreCompileInputs.cache
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\obj\Debug\TestOmronNjNxEipDriver.Console.csproj.CopyComplete
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\obj\Debug\TestOmronNjNxEipDriver.Console.exe
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\obj\Debug\TestOmronNjNxEipDriver.Console.pdb
+D:\KimiWorkspace\Omron\SoftwareRelease\OmronNjNxDriver\TestOmronNjNxEipDriver.Console\obj\Debug\TestOmronNjNxEipDriver.Console.csprojAssemblyReference.cache
